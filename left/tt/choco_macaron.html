@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>초콜릿 마카롱 - SweetTreats</title>
+
+    <!-- SEO -->
+    <meta name="description" content="바삭한 마카롱 껍질 속 진한 초콜릿 가나슈 크림이 가득한 디저트 – 초콜릿 마카롱, SweetTreats에서 즐겨보세요.">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="Cheese_cake.css" />
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">SweetTreats</div>
+        <nav class="nav">
+            <a href="../index-1.html">Home</a>
+            <a href="../right/index-2.html">Recipes</a>
+            <a href="../fhrmdls/index.html">Login</a>
+            <a href="../tt/cart.html">장바구니 보기</a>
+        </nav>
+    </header>
+
+    <!-- Main -->
+    <main class="section">
+        <div class="product-detail">
+
+            <!-- Product Image -->
+            <img src="img/choco_macaron.jpg" alt="초콜릿 마카롱" />
+
+            <!-- Product Info -->
+            <div class="product-info">
+                <h1>초콜릿 마카롱</h1>
+
+                <p>
+                    바삭하면서 부드러운 마카롱 껍질 속에 진한 초콜릿 가나슈 크림을 채운 초콜릿 마카롱입니다.  
+                    진한 초콜릿 풍미와 달콤함이 조화를 이루어 커피나 차와 함께 즐기면 더욱 맛있는 디저트입니다.
+                </p>
+
+                <h3>추천 상황</h3>
+                <ul>
+                    <li>커피 또는 티타임 간식</li>
+                    <li>손님 접대용 미니 디저트</li>
+                    <li>초콜릿 디저트를 좋아하는 분께 추천</li>
+                </ul>
+
+                <h3>재료</h3>
+                <ul>
+                    <li>아몬드 가루, 설탕, 달걀 흰자</li>
+                    <li>버터, 다크 초콜릿, 설탕 (크림용)</li>
+                </ul>
+
+                <h3>영양 정보 (1개 기준)</h3>
+                <ul>
+                    <li>칼로리: 약 110kcal</li>
+                    <li>단백질: 2g</li>
+                    <li>지방: 6g</li>
+                    <li>탄수화물: 12g</li>
+                </ul>
+
+                <h3>추천 음료</h3>
+                <ul>
+                    <li>아메리카노</li>
+                    <li>핫초콜릿</li>
+                    <li>카푸치노</li>
+                </ul>
+
+                <!-- Buttons -->
+                <button class="order-btn btn" id="addCartBtn">🛒 장바구니 담기</button>
+                <a href="../index-1.html" class="back-btn btn">← 메뉴로 돌아가기</a>
+
+                <!-- Reviews -->
+                <div class="reviews">
+                    <h3>리뷰</h3>
+                    <div class="review-item"><strong>김지은:</strong> 초콜릿 크림이 진하고 맛있어요. 달콤함이 완벽합니다!</div>
+                    <div class="review-item"><strong>박민수:</strong> 바삭하면서 부드러운 식감이 정말 좋아요.</div>
+                    <div class="review-item"><strong>이서연:</strong> 커피와 함께 먹으면 최고의 조합이에요.</div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        © 2025 SweetTreats·  
+        <a href="#">Instagram</a> | 
+        <a href="#">Facebook</a> | 
+        <a href="#">Contact</a>
+    </footer>
+
+    <!-- SCRIPT -->
+    <script>
+        // 장바구니 추가 기능
+        document.getElementById("addCartBtn").addEventListener("click", () => {
+            const product = {
+                name: "초콜릿 마카롱",
+                price: 3800,
+                quantity: 1,
+                image: "img/choco_macaron.jpg"
+            };
+
+            let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+            const existing = cart.find(item => item.name === product.name);
+
+            if (existing) {
+                existing.quantity++;
+            } else {
+                cart.push(product);
+            }
+
+            localStorage.setItem("cart", JSON.stringify(cart));
+
+            alert("장바구니에 담겼습니다! 🛒");
+
+            const btn = document.getElementById("addCartBtn");
+            btn.style.transform = "scale(1.12)";
+            setTimeout(() => btn.style.transform = "scale(1)", 180);
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,321 @@
+/* ===========================
+   Reset & 기본
+=========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Noto Sans KR', sans-serif;
+  background: linear-gradient(to bottom, #FAF9F6, #EAE6DC);
+  color: #333;
+  line-height: 1.6;
+  transition: background 0.3s, color 0.3s;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ===========================
+   Header
+=========================== */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #1B4332;
+  color: white;
+  padding: 15px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.header .logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.nav a {
+  color: white;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  color: #A3D2CA;
+}
+
+#dark-toggle {
+  margin-left: 15px;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+/* ===========================
+   Hero
+=========================== */
+.hero {
+  height: 85vh;
+  background: url('rkddkwl.jpeg') center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+}
+
+.hero-title {
+  font-size: 3.2rem;
+  margin-bottom: 20px;
+}
+
+.hero-btn {
+  background: rgba(45, 106, 79, 0.9);
+  border-radius: 12px;
+  padding: 14px 36px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background: rgba(64, 145, 108, 0.95);
+  transform: scale(1.05);
+}
+
+/* ===========================
+   Section & Filter
+=========================== */
+.section {
+  padding: 70px 50px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.4rem;
+  color: #1B4332;
+  margin-bottom: 40px;
+}
+
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.filter-buttons button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(45,106,79,0.1);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.filter-buttons button.active,
+.filter-buttons button:hover {
+  background: #2D6A4F;
+  color: white;
+}
+
+/* ===========================
+   메뉴 카드
+=========================== */
+.menu-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.menu-card {
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.menu-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.menu-card .info {
+  padding: 18px;
+}
+
+/* ===========================
+   Modal
+=========================== */
+.modal {
+  position: fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background: rgba(0,0,0,0.7);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.3s ease;
+}
+
+.modal.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.modal-content {
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(15px);
+  border-radius:16px;
+  padding:25px;
+  text-align:center;
+  position: relative;
+  transform: scale(0.9);
+  transition: 0.3s;
+}
+
+.modal.active .modal-content {
+  transform: scale(1);
+}
+
+.modal-content img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.modal-close {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  background:none;
+  border:none;
+  font-size: 1.5rem;
+  cursor:pointer;
+}
+
+.modal-nav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.modal-nav button {
+  padding: 8px 20px;
+  border: none;
+  background: #2D6A4F;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.modal-nav button:hover {
+  background: #40916C;
+}
+
+.map-wrap {
+  width: 100%;
+  max-width: 1200px;
+  height: 400px;
+  margin: 0 auto;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.map-wrap iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* ===========================
+   스크롤 애니메이션
+=========================== */
+.animate {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease-out;
+}
+
+.animate.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===========================
+   다크 모드
+=========================== */
+body.dark-mode {
+  background: #1B4332;
+  color: #FAF9CA;
+}
+
+body.dark-mode .header {
+  background: #14532D;
+  color: #EAE6DC;
+}
+
+body.dark-mode .menu-card {
+  background: rgba(255,255,255,0.1);
+  color: #EAE6DC;
+}
+
+body.dark-mode .hero-btn {
+  background: rgba(64,145,108,0.8);
+  color: #EAE6DC;
+}
+body.dark-mode .section-title {
+  color: #EAE6DC;
+}
+
+/* ===========================
+   반응형
+=========================== */
+@media(max-width:768px) {
+  .hero-title { font-size: 2rem; }
+  .section { padding: 50px 20px; }
+  .menu-container { grid-template-columns: 1fr; }
+  .modal-content { width: 90%; padding: 20px; }
+}
+
+a {
+  color: #1B4332;
+  text-decoration: none;
+}
+
+/*==================*/
+.map-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}

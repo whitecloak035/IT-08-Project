@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SweetTreats</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index-1.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">SweetTreats</div>
+    <nav class="nav">
+      <button id="dark-toggle">🍰</button>
+      <a href="../right/index-2.html">Recipes</a>
+      <a href="#store">Find Us</a>
+      <a href="../fhrmdls/index.html">Login</a>
+      <a href="tt/cart.html">장바구니 보기</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Delight in Every Bite</h1>
+    <button class="hero-btn">디저트 보러 가기</button>
+  </section>
+
+  <!-- About Section 추가 -->
+  <section id="about" class="section about">
+    <h2>About SweetTreats</h2>
+    <img src="../right/img/Tiramisu-cake.jpg" alt="티라미수 케이크">
+
+    <p>SweetTreats는 최고의 재료와 정성을 담아 만든 수제 디저트를 제공합니다.<br>
+       매일 아침 신선하게 준비된 케이크, 타르트, 마카롱을 만나보세요!</p>
+    <div class="about-grid">
+      <div class="about-item">
+        <h3>Fresh Ingredients</h3>
+        <img src="../img/qkrpxm.png" alt="빵">
+        <p>매일 아침 준비하는 신선한 재료로 최고의 맛을 구현합니다.</p>
+      </div>
+      <div class="about-item">
+        <h3>Handmade</h3>
+        <img src="../right/img/hero-dessert.jpg" alt="손맛">
+        <p>모든 디저트는 정성스럽게 손으로 직접 만들어집니다.</p>
+      </div>
+      <div class="about-item">
+        <h3>Special Recipes</h3>
+        <img src="../img/fptlvl.png" alt="레시피">
+        <p>오직 SweetTreats에서만 맛볼 수 있는 특별한 레시피를 사용합니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="section">
+    <h2>Our Dessert Menu</h2>
+    <div class="filter-buttons">
+      <button data-category="all" class="active">All</button>
+      <button data-category="cake">Cakes</button>
+      <button data-category="tart">Tarts</button>
+      <button data-category="roll">Rolls</button>
+      <button data-category="macaron">Macarons</button>
+      <button data-category="cookie">Cookies</button>
+      <button data-category="pie">Pies</button>
+      <button data-category="Pastry">Pastry</button>
+    </div>
+
+
+      <div class="menu-container">
+        <!-- Cakes -->
+        <a href="tt/Chocolate_Cake.html" class="menu-card animate" data-category="cake">
+          <img src="img/chocolate_cake.jpg" alt="초콜릿 케이크">
+          <div class="info">
+            <h3>초콜릿 케이크</h3>
+            <p>진하고 촉촉한 초콜릿 케이크, 부드러운 가나슈 토핑.</p>
+          </div>
+        </a>
+        <a href="tt/Strawberry_Shortcake.html" class="menu-card animate" data-category="cake">
+          <img src="img/strawberry_shortcake.jpg" alt="딸기 쇼트케이크">
+          <div class="info">
+            <h3>딸기 쇼트케이크</h3>
+            <p>신선한 딸기와 크림, 폭신한 스펀지 케이크의 조화.</p>
+          </div>
+        </a>
+        <a href="tt/Cheese_cake.html" class="menu-card animate" data-category="cake">
+          <img src="img/cheese_cake.jpg" alt="치즈 케이크">
+          <div class="info">
+            <h3>치즈 케이크</h3>
+            <p>진한 치즈 풍미와 바삭한 크러스트가 어우러진 클래식 디저트.</p>
+          </div>
+        </a>
+    
+        <!-- Tarts -->
+        <a href="tt/Lemon_Tart.html" class="menu-card animate" data-category="tart">
+          <img src="img/lemon_tart.jpg" alt="레몬 타르트">
+          <div class="info">
+            <h3>레몬 타르트</h3>
+            <p>상큼한 레몬 필링과 바삭한 버터 크러스트의 조화.</p>
+          </div>
+        </a>
+        <a href="tt/Fruit_Tart.html" class="menu-card animate" data-category="tart">
+          <img src="img/fruit_tart.jpg" alt="과일 타르트">
+          <div class="info">
+            <h3>과일 타르트</h3>
+            <p>제철 과일과 커스터드 크림, 황금빛 타르트 쉘 위의 달콤함.</p>
+          </div>
+        </a>
+        <a href="tt/Chocolate_Tart.html" class="menu-card animate" data-category="tart">
+          <img src="img/choco_tart.jpg" alt="초콜릿 타르트">
+          <div class="info">
+            <h3>초콜릿 타르트</h3>
+            <p>진한 초콜릿과 고소한 타르트 크러스트의 완벽한 조합.</p>
+          </div>
+        </a>
+    
+        <!-- Rolls -->
+        <a href="tt/Swiss_Roll.html" class="menu-card animate" data-category="roll">
+          <img src="img/swiss_roll.jpg" alt="스위스 롤">
+          <div class="info">
+            <h3>스위스 롤</h3>
+            <p>부드러운 스펀지에 크림을 말아 만든, 티타임에 딱 맞는 달콤함.</p>
+          </div>
+        </a>
+        <a href="tt/Matcha_Roll.html" class="menu-card animate" data-category="roll">
+          <img src="img/matcha_roll.jpg" alt="말차 롤">
+          <div class="info">
+            <h3>말차 롤</h3>
+            <p>일본식 말차 향 스펀지와 달콤한 크림 필링의 조화.</p>
+          </div>
+        </a>
+        <a href="tt/Strawberry_Roll.html" class="menu-card animate" data-category="roll">
+          <img src="img/strawberry_roll.jpg" alt="딸기 롤">
+          <div class="info">
+            <h3>딸기 롤</h3>
+            <p>상큼한 딸기와 생크림을 돌돌 말아 만든 인기 롤 케이크.</p>
+          </div>
+        </a>
+    
+        <!-- Macarons -->
+        <a href="tt/Vanilla_Macaron.html" class="menu-card animate" data-category="macaron">
+          <img src="img/vanilla_macaron.jpg" alt="바닐라 마카롱">
+          <div class="info">
+            <h3>바닐라 마카롱</h3>
+            <p>부드럽고 달콤한 바닐라 크림이 들어간 프랑스식 마카롱.</p>
+          </div>
+        </a>
+        <a href="tt/choco_macaron.html" class="menu-card animate" data-category="macaron">
+          <img src="img/choco_macaron.jpg" alt="초콜릿 마카롱">
+          <div class="info">
+            <h3>초콜릿 마카롱</h3>
+            <p>진한 초콜릿 크림이 샌드된 달콤한 마카롱.</p>
+          </div>
+        </a>
+    
+        <!-- Cookies -->
+        <a href="tt/choco_chip_cookie.html" class="menu-card animate" data-category="cookie">
+          <img src="img/choco_chip_cookie.jpg" alt="초콜릿 칩 쿠키">
+          <div class="info">
+            <h3>초콜릿 칩 쿠키</h3>
+            <p>겉은 바삭, 속은 촉촉한 달콤한 쿠키.</p>
+          </div>
+        </a>
+        <a href="tt/butter_cookie.html" class="menu-card animate" data-category="cookie">
+          <img src="img/butter_cookie.jpg" alt="버터 쿠키">
+          <div class="info">
+            <h3>버터 쿠키</h3>
+            <p>고소한 버터 향 가득, 클래식한 홈메이드 쿠키.</p>
+          </div>
+        </a>
+    
+        <!-- Pies -->
+        <a href="tt/apple_pie.html" class="menu-card animate" data-category="pie">
+          <img src="img/apple_pie.jpg" alt="애플 파이">
+          <div class="info">
+            <h3>애플 파이</h3>
+            <p>따뜻한 사과와 시나몬이 어우러진 홈메이드 파이.</p>
+          </div>
+        </a>
+        <a href="tt/cherry_pie.html" class="menu-card animate" data-category="pie">
+          <img src="img/cherry_pie.jpg" alt="체리 파이">
+          <div class="info">
+            <h3>체리 파이</h3>
+            <p>달콤한 체리와 바삭한 파이 크러스트의 완벽한 조화.</p>
+          </div>
+        </a>
+        <!-- Pastry -->
+        <a href="tt/croissant.html" class="menu-card animate" data-category="Pastry">
+          <img src="img/croissant.jpg" alt="크루와상">
+          <div class="info">
+            <h3>크루와상</h3>
+            <p>하늘에 초승달같은 모양에 겹겹이 얆은 층이 바싹하고 고소한 빵빵</p>
+          </div>
+        </a>
+  
+      </div>
+    </section>
+
+
+  <!-- Newsletter Section 추가 -->
+  <section id="newsletter" class="section newsletter">
+    <h2>🍓 뉴스레터 구독</h2>
+    <p>신제품 출시, 할인 소식, 이벤트 정보를 가장 먼저 받아보세요!</p>
+    <form class="newsletter-form">
+      <input type="email" placeholder="이메일을 입력하세요" required>
+      <button type="submit">구독하기</button>
+    </form>
+  </section>
+
+  <!-- Store Section -->
+  <section id="store" class="section">
+    <h2>Find Us</h2>
+    <div class="map-container">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3163.012337080793!2d126.97796931530944!3d37.56653597979881!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357ca310c0c90e69%3A0x7df2d7e7d0ac1a39!2z7ISc7Jq47Yq567OE7IucIOykkeu2gOyVhO2MjA!5e0!3m2!1sko!2skr!4v1700000000000"
+        width="100%"
+        height="400"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy">
+      </iframe>
+      <p>구글 지도</p>
+    </div>
+  </section>
+
+  <!-- Footer 추가 -->
+  <footer class="footer">
+    <p>© 2025 SweetTreats. All Rights Reserved.</p>
+    <div class="footer-links">
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#newsletter">Newsletter</a>
+      <a href="#store">Find Us</a>
+    </div>
+  </footer>
+
+  <script src="index-1.js"></script>
+</body>
+</html>

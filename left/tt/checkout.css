@@ -1,0 +1,37 @@
+body {
+    font-family:'Noto Sans KR', sans-serif; 
+    background:#faf7f4; 
+    padding:40px;
+}
+h1 {
+    text-align:center; 
+    color:#4a2c1e;
+}
+.checkout-container {
+    max-width:600px; 
+    margin:40px auto; 
+    background:#fff; 
+    border-radius:12px; 
+    padding:30px; 
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+input, select {
+    width:100%; 
+    padding:10px; 
+    margin:8px 0 16px; 
+    border-radius:6px; 
+    border:1px solid #ccc;
+}
+button {
+    width:100%; 
+    padding:12px; 
+    background:#c95c17; 
+    color:#fff; 
+    font-size:16px; 
+    border:none; 
+    border-radius:8px; 
+    cursor:pointer;
+}
+button:hover {
+    background:#a94b14;
+}

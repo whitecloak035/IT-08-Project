@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>애플 파이 레시피</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+/* --- 기본 스타일 --- */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #fffaf0, #f0f8ff);
+    color: #333;
+    opacity: 0;
+    transition: opacity 0.8s ease;
+}
+body.fade-in { opacity: 1; }
+
+a { text-decoration: none; color: inherit; }
+
+/* --- 헤더 --- */
+header {
+    position: sticky;
+    top: 0;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    padding: 20px 40px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    z-index: 100;
+}
+header h2 {
+    color: #ff7f50;
+    margin: 0;
+    font-weight: 600;
+}
+
+/* --- 컨테이너 --- */
+.container {
+    max-width: 900px;
+    margin: 60px auto;
+    background: #ffffffdd;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+    backdrop-filter: blur(5px);
+}
+
+/* --- 이미지 & 오버레이 --- */
+.recipe-image {
+    width: 100%;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    position: relative;
+}
+.recipe-title-overlay {
+    position: absolute;
+    bottom: 20px;
+    left: 30px;
+    color: white;
+    font-size: 36px;
+    font-weight: 700;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+}
+
+/* --- 제목 --- */
+h1 {
+    font-size: 36px;
+    color: #ff7f50;
+    margin-bottom: 8px;
+}
+.sub {
+    font-size: 18px;
+    opacity: 0.8;
+    margin-bottom: 30px;
+}
+
+/* --- 섹션 제목 --- */
+h2 {
+    margin-top: 40px;
+    color: #ff7f50;
+    font-size: 24px;
+    border-left: 6px solid #ff7f50;
+    padding-left: 12px;
+}
+
+/* --- 목록 --- */
+ul, ol {
+    line-height: 1.9;
+    font-size: 17px;
+    margin-left: 20px;
+}
+ul li::before {
+    content: "🍴"; 
+    margin-right: 8px;
+}
+ol li::before {
+    content: "•"; 
+    margin-right: 8px;
+    color: #ff7f50;
+    font-weight: bold;
+}
+
+/* --- 돌아가기 버튼 --- */
+a.back-btn {
+    display: inline-block;
+    margin-top: 40px;
+    padding: 12px 25px;
+    background: #ff7f50;
+    color: white;
+    font-weight: 600;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+a.back-btn:hover {
+    background: #ff9e7a;
+    transform: translateY(-2px);
+}
+
+/* --- 반응형 --- */
+@media(max-width: 768px){
+    .container { padding: 25px; margin: 40px 20px; }
+    h1 { font-size: 28px; }
+    h2 { font-size: 20px; }
+    .recipe-title-overlay { font-size: 28px; left: 20px; bottom: 15px; }
+}
+@media(max-width: 480px){
+    h1 { font-size: 24px; }
+    h2 { font-size: 18px; }
+    ul, ol { font-size: 16px; }
+}
+</style>
+</head>
+<body>
+<header>
+    <h2>Sweet Recipes</h2>
+</header>
+
+<div class="container">
+    <!-- 이미지 -->
+    <div style="position:relative;">
+        <img src="../img/apple-pie.jpg" class="recipe-image">
+        <div class="recipe-title-overlay">애플 파이</div>
+    </div>
+
+    <!-- 부제 -->
+    <div class="sub">달콤하고 향긋한 홈메이드 애플 파이 레시피</div>
+
+    <!-- 재료 -->
+    <h2>재료</h2>
+    <ul>
+        <li>사과 3~4개 (중간 크기, 껍질 제거 후 얇게 슬라이스)</li>
+        <li>설탕 80g</li>
+        <li>시나몬 가루 1작은술</li>
+        <li>버터 30g</li>
+        <li>밀가루 200g (파이 반죽용)</li>
+        <li>버터 100g (차가운, 파이 반죽용)</li>
+        <li>물 50ml (차가운)</li>
+        <li>소금 한 꼬집</li>
+        <li>레몬즙 1큰술</li>
+        <li>계란 1개 (표면에 바를 용도)</li>
+    </ul>
+
+    <!-- 만드는 법 -->
+    <h2>만드는 방법</h2>
+    <ol>
+        <li>밀가루, 차가운 버터, 소금을 섞어 파이 반죽을 만든 후 냉장고에서 30분 휴지시킨다.</li>
+        <li>사과를 얇게 썰어 레몬즙, 설탕, 시나몬 가루와 섞는다.</li>
+        <li>반죽을 꺼내 반으로 나누어 파이 틀에 깔고, 사과 속을 채운다.</li>
+        <li>나머지 반죽으로 덮개를 덮거나 격자 모양으로 장식한다.</li>
+        <li>계란을 풀어 반죽 표면에 발라준다.</li>
+        <li>예열된 오븐 180도에서 40~45분간 노릇하게 굽는다.</li>
+        <li>식힌 후 접시에 담아 서빙한다.</li>
+    </ol>
+
+    <!-- 뒤로가기 -->
+    <a href="../index-2.html" class="back-btn">← 돌아가기</a>
+</div>
+
+<script>
+window.onload = () => {
+    document.body.classList.add("fade-in");
+};
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>결제 - SweetTreats</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="checkout.css" />
+</head>
+<body>
+<h1>결제하기</h1>
+<div class="checkout-container">
+<form onsubmit="return completePayment()">
+  <label>이름</label><input type="text" id="name" required>
+  <label>주소</label><input type="text" id="address" required>
+  <label>결제 방법</label>
+  <select id="payment" required>
+    <option value="card">신용카드</option>
+    <option value="bank">계좌이체</option>
+    <option value="cash">현장 결제</option>
+  </select>
+  <button type="submit">결제 완료</button>
+</form>
+</div>
+</body>
+<script src="checkout.js"></script>
+</html>

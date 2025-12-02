@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>치즈케이크 - SweetTreats</title>
+
+    <!-- SEO -->
+    <meta name="description" content="부드럽고 진한 치즈 풍미가 매력적인 치즈케이크 – SweetTreats. 고소하고 달콤한 클래식 디저트.">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="Cheese_cake.css" />
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">SweetTreats</div>
+        <nav class="nav">
+            <a href="../index-1.html">Home</a>
+            <a href="../right/index-2.html">Recipes</a>
+            <a href="../fhrmdls/index.html">Login</a>
+            <a href="../tt/cart.html">장바구니 보기</a>
+        </nav>
+    </header>
+
+    <!-- Main -->
+    <main class="section">
+        <div class="product-detail">
+
+            <!-- Product Image -->
+            <img src="img/cheese cake.jpg" alt="치즈케이크" />
+
+            <!-- Product Info -->
+            <div class="product-info">
+                <h1>치즈케이크</h1>
+
+                <p>
+                    고소하고 진한 크림치즈가 풍부하게 느껴지는 클래식 치즈케이크입니다.  
+                    부드럽고 촉촉한 식감과 달콤함이 조화를 이루어,  
+                    커피나 홍차와 함께하면 더욱 풍성한 디저트 시간을 선사합니다.
+                </p>
+
+                <h3>추천 상황</h3>
+                <ul>
+                    <li>달콤하지만 너무 무겁지 않은 디저트를 원할 때</li>
+                    <li>카페 분위기를 내고 싶은 오후 티타임</li>
+                    <li>손님 접대용 디저트로 준비할 때</li>
+                </ul>
+
+                <h3>재료</h3>
+                <ul>
+                    <li>크림치즈</li>
+                    <li>설탕, 버터</li>
+                    <li>달걀</li>
+                    <li>비스킷 크러스트</li>
+                </ul>
+
+                <h3>영양 정보 (1조각 기준)</h3>
+                <ul>
+                    <li>칼로리: 약 360kcal</li>
+                    <li>단백질: 6g</li>
+                    <li>지방: 24g</li>
+                    <li>탄수화물: 27g</li>
+                </ul>
+
+                <h3>추천 음료</h3>
+                <ul>
+                    <li>아메리카노</li>
+                    <li>얼그레이 티</li>
+                    <li>바닐라 라떼</li>
+                </ul>
+
+                <!-- Buttons -->
+                <button class="order-btn btn" id="addCartBtn">🛒 장바구니 담기</button>
+                <a href="../index-1.html" class="back-btn btn">← 메뉴로 돌아가기</a>
+
+                <!-- Reviews -->
+                <div class="reviews">
+                    <h3>리뷰</h3>
+                    <div class="review-item"><strong>김지은:</strong> 치즈 맛이 진하고 부드럽게 넘어가요!</div>
+                    <div class="review-item"><strong>박민수:</strong> 단맛이 적당해서 커피랑 정말 잘 어울립니다.</div>
+                    <div class="review-item"><strong>이서연:</strong> 디저트로 딱 좋아요. 또 주문할 것 같아요!</div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        © 2025 SweetTreats·  
+        <a href="#">Instagram</a> | 
+        <a href="#">Facebook</a> | 
+        <a href="#">Contact</a>
+    </footer>
+
+    <!-- SCRIPT -->
+    <script>
+        // 장바구니 추가 기능
+        document.getElementById("addCartBtn").addEventListener("click", () => {
+            const product = {
+                name: "치즈케이크",
+                price: 9200,
+                quantity: 1,
+                image: "img/cheese cake.jpg"
+            };
+
+            let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+            const existing = cart.find(item => item.name === product.name);
+
+            if (existing) {
+                existing.quantity++;
+            } else {
+                cart.push(product);
+            }
+
+            localStorage.setItem("cart", JSON.stringify(cart));
+
+            alert("장바구니에 담겼습니다! 🛒");
+
+            const btn = document.getElementById("addCartBtn");
+            btn.style.transform = "scale(1.12)";
+            setTimeout(() => btn.style.transform = "scale(1)", 180);
+        });
+    </script>
+
+</body>
+</html>

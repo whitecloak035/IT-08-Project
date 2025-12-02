@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>초코 머핀 레시피</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+/* --- 기본 스타일 --- */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #fffaf0, #f0f8ff);
+    color: #333;
+    opacity: 0;
+    transition: opacity 0.8s ease;
+}
+body.fade-in { opacity: 1; }
+
+a { text-decoration: none; color: inherit; }
+
+/* --- 헤더 --- */
+header {
+    position: sticky;
+    top: 0;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    padding: 20px 40px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    z-index: 100;
+}
+header h2 {
+    color: #ff7f50;
+    margin: 0;
+    font-weight: 600;
+}
+
+/* --- 컨테이너 --- */
+.container {
+    max-width: 900px;
+    margin: 60px auto;
+    background: #ffffffdd;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+    backdrop-filter: blur(5px);
+}
+
+/* --- 이미지 & 오버레이 --- */
+.recipe-image {
+    width: 100%;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    position: relative;
+}
+.recipe-title-overlay {
+    position: absolute;
+    bottom: 20px;
+    left: 30px;
+    color: white;
+    font-size: 36px;
+    font-weight: 700;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+}
+
+/* --- 제목 --- */
+h1 {
+    font-size: 36px;
+    color: #ff7f50;
+    margin-bottom: 8px;
+}
+.sub {
+    font-size: 18px;
+    opacity: 0.8;
+    margin-bottom: 30px;
+}
+
+/* --- 섹션 제목 --- */
+h2 {
+    margin-top: 40px;
+    color: #ff7f50;
+    font-size: 24px;
+    border-left: 6px solid #ff7f50;
+    padding-left: 12px;
+}
+
+/* --- 목록 --- */
+ul, ol {
+    line-height: 1.9;
+    font-size: 17px;
+    margin-left: 20px;
+}
+ul li::before {
+    content: "🍴"; 
+    margin-right: 8px;
+}
+ol li::before {
+    content: "•"; 
+    margin-right: 8px;
+    color: #ff7f50;
+    font-weight: bold;
+}
+
+/* --- 돌아가기 버튼 --- */
+a.back-btn {
+    display: inline-block;
+    margin-top: 40px;
+    padding: 12px 25px;
+    background: #ff7f50;
+    color: white;
+    font-weight: 600;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+a.back-btn:hover {
+    background: #ff9e7a;
+    transform: translateY(-2px);
+}
+
+/* --- 반응형 --- */
+@media(max-width: 768px){
+    .container { padding: 25px; margin: 40px 20px; }
+    h1 { font-size: 28px; }
+    h2 { font-size: 20px; }
+    .recipe-title-overlay { font-size: 28px; left: 20px; bottom: 15px; }
+}
+@media(max-width: 480px){
+    h1 { font-size: 24px; }
+    h2 { font-size: 18px; }
+    ul, ol { font-size: 16px; }
+}
+</style>
+</head>
+<body>
+<header>
+    <h2>Sweet Recipes</h2>
+</header>
+
+<div class="container">
+    <!-- 이미지 -->
+    <div style="position:relative;">
+        <img src="../img/Chocolate Chip Muffin.jpg" class="recipe-image">
+        <div class="recipe-title-overlay">초코 머핀</div>
+    </div>
+
+    <!-- 부제 -->
+    <div class="sub">진한 초콜릿 맛과 촉촉한 식감의 홈메이드 초코 머핀 레시피</div>
+
+    <!-- 재료 -->
+    <h2>재료</h2>
+    <ul>
+        <li>박력분 150g</li>
+        <li>코코아 가루 30g</li>
+        <li>베이킹파우더 1작은술</li>
+        <li>소금 한 꼬집</li>
+        <li>설탕 100g</li>
+        <li>달걀 2개</li>
+        <li>우유 100ml</li>
+        <li>식물성 오일 50ml</li>
+        <li>초콜릿 칩 80g</li>
+        <li>바닐라 에센스 1작은술</li>
+    </ul>
+
+    <!-- 만드는 법 -->
+    <h2>만드는 방법</h2>
+    <ol>
+        <li>오븐을 180도(섭씨)로 예열한다.</li>
+        <li>마른 재료(박력분, 코코아, 베이킹파우더, 소금)를 체에 내려 섞는다.</li>
+        <li>달걀과 설탕을 섞어 부드럽게 푼다.</li>
+        <li>우유, 오일, 바닐라 에센스를 넣고 섞는다.</li>
+        <li>마른 재료를 넣고 주걱으로 가볍게 섞는다.</li>
+        <li>초콜릿 칩을 넣는다.</li>
+        <li>머핀 틀에 반죽을 2/3 정도 채운다.</li>
+        <li>예열된 오븐에서 18~20분간 굽는다.</li>
+        <li>식힌 후 틀에서 꺼내 서빙한다.</li>
+    </ol>
+
+    <!-- 뒤로가기 -->
+    <a href="../index-2.html" class="back-btn">← 돌아가기</a>
+</div>
+
+<script>
+window.onload = () => {
+    document.body.classList.add("fade-in");
+};
+</script>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>바닐라 크림 푸딩 레시피</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* --- 기본 스타일 --- */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #fffaf0, #fff5ee);
+    color: #333;
+    opacity: 0;
+    transition: opacity 0.8s ease;
+}
+body.fade-in { opacity: 1; }
+
+a { text-decoration: none; color: inherit; }
+
+/* --- 헤더 --- */
+header {
+    position: sticky;
+    top: 0;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    padding: 20px 40px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    z-index: 100;
+}
+header h2 {
+    color: #f5c16c;
+    margin: 0;
+    font-weight: 600;
+}
+
+/* --- 컨테이너 --- */
+.container {
+    max-width: 900px;
+    margin: 60px auto;
+    background: #ffffffdd;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+    backdrop-filter: blur(5px);
+}
+
+/* --- 이미지 & 오버레이 --- */
+.recipe-image {
+    width: 100%;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    position: relative;
+}
+.recipe-title-overlay {
+    position: absolute;
+    bottom: 20px;
+    left: 30px;
+    color: white;
+    font-size: 36px;
+    font-weight: 700;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+}
+
+/* --- 제목 --- */
+h1 {
+    font-size: 36px;
+    color: #f5c16c;
+    margin-bottom: 8px;
+}
+.sub {
+    font-size: 18px;
+    opacity: 0.8;
+    margin-bottom: 30px;
+}
+
+/* --- 섹션 제목 --- */
+h2 {
+    margin-top: 40px;
+    color: #f5c16c;
+    font-size: 24px;
+    border-left: 6px solid #f5c16c;
+    padding-left: 12px;
+}
+
+/* --- 목록 --- */
+ul, ol {
+    line-height: 1.9;
+    font-size: 17px;
+    margin-left: 20px;
+}
+ul li::before {
+    content: "🍮"; 
+    margin-right: 8px;
+}
+ol li::before {
+    content: "•"; 
+    margin-right: 8px;
+    color: #f5c16c;
+    font-weight: bold;
+}
+
+/* --- 돌아가기 버튼 --- */
+a.back-btn {
+    display: inline-block;
+    margin-top: 40px;
+    padding: 12px 25px;
+    background: #f5c16c;
+    color: white;
+    font-weight: 600;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+a.back-btn:hover {
+    background: #f7d28c;
+    transform: translateY(-2px);
+}
+
+/* --- 반응형 --- */
+@media(max-width: 768px){
+    .container { padding: 25px; margin: 40px 20px; }
+    h1 { font-size: 28px; }
+    h2 { font-size: 20px; }
+    .recipe-title-overlay { font-size: 28px; left: 20px; bottom: 15px; }
+}
+@media(max-width: 480px){
+    h1 { font-size: 24px; }
+    h2 { font-size: 18px; }
+    ul, ol { font-size: 16px; }
+}
+</style>
+</head>
+<body>
+<header>
+    <h2>Sweet Recipes</h2>
+</header>
+
+<div class="container">
+    <!-- 이미지 -->
+    <div style="position:relative;">
+        <img src="../img/vanilla cream pudding.jpg" class="recipe-image">
+        <div class="recipe-title-overlay">바닐라 크림 푸딩</div>
+    </div>
+
+    <!-- 부제 -->
+    <div class="sub">부드럽고 달콤한 바닐라 향이 살아있는 홈메이드 크림 푸딩</div>
+
+    <!-- 재료 -->
+    <h2>재료</h2>
+    <ul>
+        <li>우유 400ml</li>
+        <li>설탕 50g</li>
+        <li>바닐라빈 1개 또는 바닐라 익스트랙 1작은술</li>
+        <li>계란 노른자 3개</li>
+        <li>생크림 100ml</li>
+        <li>젤라틴 5g (선택, 더 단단한 푸딩용)</li>
+    </ul>
+
+    <!-- 만드는 법 -->
+    <h2>만드는 방법</h2>
+    <ol>
+        <li>젤라틴을 사용할 경우, 찬물에 불려 준비한다.</li>
+        <li>우유와 바닐라빈(또는 익스트랙)을 냄비에 넣고 끓이지 않고 살짝 데운다.</li>
+        <li>계란 노른자를 설탕과 함께 거품이 생기도록 섞는다.</li>
+        <li>데운 우유를 조금씩 계란에 넣으면서 잘 섞는다.</li>
+        <li>혼합물을 냄비에 다시 넣고 약한 불에서 저어가며 농도가 살짝 올라올 때까지 끓인다.</li>
+        <li>불을 끄고 젤라틴과 생크림을 넣어 섞는다.</li>
+        <li>푸딩 컵에 부어 냉장고에서 최소 2~3시간 이상 굳힌다.</li>
+        <li>원하면 캐러멜 시럽이나 과일을 얹어 장식한다.</li>
+    </ol>
+
+    <!-- 뒤로가기 -->
+    <a href="../index-2.html" class="back-btn">← 돌아가기</a>
+</div>
+
+<script>
+window.onload = () => {
+    document.body.classList.add("fade-in");
+};
+</script>
+</body>
+</html>

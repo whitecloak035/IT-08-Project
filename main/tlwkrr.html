@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>선택</title>
+  <link rel="stylesheet" href="tlwkrr.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- 중앙 원 -->
+    <div class="circle">
+      <img src="../img/rkddkwl.jpeg" alt="중앙 이미지">
+    </div>
+
+    <!-- 왼쪽: 디저트 -->
+    <a href="../left/index-1.html" class="half left">
+      <img src="../img/qkrpxm.png" alt="디저트 이미지">
+      <div class="title">DESSERT</div>
+      <div class="subtitle">달콤한 디저트 신상 소개</div>
+      <div class="desc">지금 가장 핫한 디저트가 궁금하다면?</div>
+    </a>
+
+    <!-- 오른쪽: 프랜차이즈 -->
+    <a href="../right/index-2.html" class="half right">
+      <img src="../img/fptlvl.png" alt="레시피 이미지">
+      <div class="title">FRANCHISE</div>
+      <div class="subtitle">승승장구 베이킹을 하고 싶으면?</div>
+      <div class="desc">달콤하고 달달한 레시피를 알고 싶으면?</div>
+    </a>
+  </div>
+</body>
+<script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyC2oR-_-knJopORVQs0T3rItO9Npq0YRlk",
+    authDomain: "dessert-30253.firebaseapp.com",
+    projectId: "dessert-30253",
+    storageBucket: "dessert-30253.firebasestorage.app",
+    messagingSenderId: "275567390046",
+    appId: "1:275567390046:web:7aaa0b416cc1aa561df3cf",
+    measurementId: "G-QYBP6X76KQ"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script>
+</html>
